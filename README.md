@@ -1,4 +1,4 @@
-# CrowdStrike UML
+# CrowdStrike UML (Personal Copy of Repo for Individual Editing)
 Welcome to Team CrowdStrike's UML Class Editor: a Java project featuring a command line interface that allows users to create customized classes, describe them with attributes, and relate them in a user-friendly text format. 
 
 Created for MU's CSCI420 in the Spring semester of 2025.
